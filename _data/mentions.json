@@ -1,6 +1,26 @@
 {
-  "lastScanned": "2026-12-06T20:02:45.799Z",
+  "lastScanned": "2026-12-14T03:28:55.656Z",
   "posts": {
+    "https://www.personalcanon.com/p/why-dont-we-have-more-personal-software": {
+      "title": "why don’t we have more personal software?",
+      "description": "on software as a medium of self-expression ✦ and how to build your own tools for thought",
+      "imageUrl": "https://substackcdn.com/image/fetch/w_300,h_300,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4c37d6b2-fa1e-4878-be3a-b30546ff095e_2234x1856.jpeg",
+      "url": "https://www.personalcanon.com/p/why-dont-we-have-more-personal-software",
+      "pubDate": "Wed, 09 Dec 2026 17:01:42 GMT",
+      "lastmod": "2026-12-14",
+      "contentHash": "bc048290d381a055c8cf49ae29600b65",
+      "mentions": [
+        {
+          "keywords": [
+            "Proust"
+          ],
+          "prevContext": null,
+          "mentionContext": "<li><p>Read 50+ books a year (and many of these books aren’t self-help books! they include Proust and Flaubert and academic monographs)</p></li>",
+          "nextContext": "<li><p>Journal <em>almost</em> every day</p></li>",
+          "nearestHeading": null
+        }
+      ]
+    },
     "https://www.personalcanon.com/p/im-teaching-2-workshops-this-summer": {
       "title": "i'm teaching 2 workshops this summer and you're invited",
       "description": "research, write, make, and reflect with me at ultralight school (NYC) and FWB Fest (Idyllwild, CA)",
@@ -223,7 +243,7 @@
       "url": "https://www.personalcanon.com/p/weve-created-a-society-where-artists",
       "pubDate": "Wed, 28 Jan 2026 16:02:14 GMT",
       "lastmod": "2026-01-30",
-      "contentHash": "cec9b4c932747a17862d3df6ce9c4cb9",
+      "contentHash": "35e9eefccb582c56b210e6fcfa8a6c78",
       "mentions": [
         {
           "keywords": [
@@ -252,7 +272,7 @@
       "url": "https://www.personalcanon.com/p/best-books-essays-and-poems-of-2025",
       "pubDate": "Wed, 14 Jan 2026 14:03:01 GMT",
       "lastmod": "2026-01-14",
-      "contentHash": "9b01f3222f50db513f6030650ee637a1",
+      "contentHash": "fc1290e80bc8216eea4ef26725baf755",
       "mentions": [
         {
           "keywords": [
@@ -321,7 +341,7 @@
       "url": "https://www.personalcanon.com/p/everything-i-read-in-october-and",
       "pubDate": "Wed, 03 Dec 2025 23:24:01 GMT",
       "lastmod": "2025-12-06",
-      "contentHash": "bc6a4aff28182a540fb78109f5b0d423",
+      "contentHash": "1e1e3581f76ad62ad179f73b69450293",
       "mentions": [
         {
           "keywords": [
@@ -369,26 +389,6 @@
           "mentionContext": "<blockquote><p>I have this <a href=\"https://www.personalcanon.com/p/no-one-told-me-about-proust?utm_source=publication-search\">Proust newsletter</a> that went viral earlier this year. It’s something like 5,000 words…a <em>lot</em> of people read to the end. I have comments and emails that reference things deep into the post. I feel very strongly that <strong>people </strong><em><strong>can</strong></em><strong> read something long-form on their phones, but it’s very easy to get bored. And so a lot of the formatting I do is to [make the post] feel as visually varied as possible.</strong> Lists are a nice visual break; block quotes are a nice visual break; having generous images throughout; having a few short paragraphs and a few long ones. Sometimes I see newsletters where I’m like, the content in this is so good, but there are no images. There are no subheadings. There are no little lists…<strong>Visual variation is how you get people to read long-form on a screen.</strong></p></blockquote>",
           "nextContext": null,
           "nearestHeading": "Writing advice, why we love Substack, and why we still love being edited"
-        }
-      ]
-    },
-    "https://www.personalcanon.com/p/everything-i-read-in-june-2025": {
-      "title": "everything i read in june 2025",
-      "description": "5 books about design, grief, spirituality and history ✦ and recent films from China, Taiwan and Vietnam",
-      "imageUrl": "https://substackcdn.com/image/fetch/w_300,h_300,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F89b39a39-9083-403f-b098-9bd5d9326788_3102x2490.png",
-      "url": "https://www.personalcanon.com/p/everything-i-read-in-june-2025",
-      "pubDate": "Wed, 02 Jul 2025 00:30:39 GMT",
-      "lastmod": "2025-07-02",
-      "contentHash": "fd58da76859d5616bf5f6d26d8e64198",
-      "mentions": [
-        {
-          "keywords": [
-            "Proust"
-          ],
-          "prevContext": "<h4>Poetry</h4>",
-          "mentionContext": "<p>In my recent newsletter about Proust, I briefly mentioned a poem by the children’s book author and theatrical poet Ruth Krauss.</p>",
-          "nextContext": null,
-          "nearestHeading": "Poetry"
         }
       ]
     }
